@@ -6,7 +6,7 @@ metadata:
     app: hello-world
   annotations:
     argocd-image-updater.argoproj.io/myapp.update-strategy: newest-build
-    argocd-image-updater.argoproj.io/image-list: myapp=docker.io/kjhak0416/myapp
+    argocd-image-updater.argoproj.io/image-list: myapp=kjhak0416/myapp
 spec:
   replicas: 2
   selector:
